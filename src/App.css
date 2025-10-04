@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top left, #0f2027, #203a43, #2c5364);
+  color: #ffffff;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 🔹 Header Title */
+body > div:first-child {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-align: center;
+  margin-top: 20px;
+  text-shadow: 0 0 10px #6a11cb, 0 0 20px #2575fc;
+  letter-spacing: 1px;
+}
+
+/* 🔹 Top bar with wallet buttons */
+.top-bar {
+  width: 90%;
+  max-width: 900px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+  padding: 14px 25px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* 🔹 Wallet buttons style */
+.wallet-adapter-button {
+  background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%) !important;
+  color: white !important;
+  font-weight: 600;
+  border-radius: 10px !important;
+  padding: 10px 18px !important;
+  box-shadow: 0 0 10px rgba(101, 60, 255, 0.6);
+  transition: all 0.3s ease;
+}
+
+.wallet-adapter-button:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 20px rgba(101, 60, 255, 0.9);
+}
+
+/* 🔹 Disconnect button (red theme) */
+.wallet-adapter-button-trigger[aria-label="Disconnect"] {
+  background: linear-gradient(90deg, #ff1744 0%, #ff5252 100%) !important;
+  box-shadow: 0 0 10px rgba(255, 82, 82, 0.6);
+}
+
+.wallet-adapter-button-trigger[aria-label="Disconnect"]:hover {
+  box-shadow: 0 0 20px rgba(255, 82, 82, 0.9);
+  transform: scale(1.07);
+}
+
+/* 🔹 Horizontal layout for Airdrop, SendTokens, SignMessage */
+.wallet-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 60px;
+  padding: 0 20px;
+}
+
+/* 🔹 Each wallet feature section */
+.wallet-section {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 25px;
+  width: 280px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.wallet-section:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+/* 🔹 Input fields */
+input {
+  width: 85%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* 🔹 Buttons inside wallet sections */
+button {
+  background: linear-gradient(90deg, #00c853 0%, #b2ff59 100%);
+  color: #0d1117;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  margin: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #76ff03 0%, #b2ff59 100%);
+}
+
+/* 🔹 Balance text */
+p {
+  font-size: 15px;
+  margin-top: 10px;
+  color: #b3e5fc;
+  font-weight: 500;
+}
