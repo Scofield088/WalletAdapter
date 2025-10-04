@@ -19,7 +19,7 @@ A simple React + Vite based decentralized web app that lets users connect their 
   Digitally sign messages using your connected wallet for authentication or verification.
 
 - ⚡ **Devnet Integration**  
-  Built on Solana **Devnet** using an RPC endpoint (stored securely in `.env`).
+  Note:-Built on Solana **Devnet** using an RPC endpoint (stored securely in `.env`).
 
 ---
 
